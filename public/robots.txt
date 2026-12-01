@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dingzheng258.github.io/hear-score/sitemap.xml
